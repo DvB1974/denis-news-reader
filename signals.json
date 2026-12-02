@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-02T08:00:20.522053+00:00",
+  "generated_at": "2026-12-02T09:00:21.882062+00:00",
   "signals": [
     {
       "id": "news-1-803a1d3c40",
@@ -53,7 +53,23 @@
       ]
     },
     {
-      "id": "news-4-eb6b4e9ad5",
+      "id": "news-4-16c03ea154",
+      "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
+      "summary": "Aron previously criticized Robinhood for listing a tokenized version of AMC's shares and demanded that trading stop.",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "risk",
+      "url": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
+      "source_name": "The Block",
+      "published_at": "2026-12-02T08:51:11+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-5-eb6b4e9ad5",
       "title": "Opvolgers Lagarde: standpunten kandidaten over bitcoin, stablecoins en CBDCs",
       "summary": "Changing of Lagarde: How the candidates to be next ECB president view bitcoin, stablecoins and CBDCs",
       "type": "news",
@@ -69,7 +85,7 @@
       ]
     },
     {
-      "id": "news-5-d89343b8cf",
+      "id": "news-6-d89343b8cf",
       "title": "ECB en EU centrale banken willen MiCA-depositorequirements voor stablecoins aanpassen",
       "summary": "The ECB and EU central banks want to replace MiCA’s stablecoin bank-deposit requirements with liquidity thresholds, warning that sudden withdrawals could strain lenders.",
       "type": "news",
@@ -85,7 +101,7 @@
       ]
     },
     {
-      "id": "news-6-23fee21bfb",
+      "id": "news-7-23fee21bfb",
       "title": "EBA publiceert ontwerpmethodologie voor boeterollen onder MiCA",
       "summary": "​The European Banking Authority (EBA) published today a Consultation Paper with a draft methodology for setting fines in its role as supervisor under MiCA. The objective is to ensure that fines imposed on issuers of significant crypto-assets are consistent, proportionate and transparent, and effectively support compliance with the regulatory framework.",
       "type": "regulation",
@@ -102,7 +118,7 @@
       ]
     },
     {
-      "id": "news-7-0e18c90fe9",
+      "id": "news-8-0e18c90fe9",
       "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
       "summary": "USD1's depegging coincided with a sharp decline in WLFI token following concerns surrounding a large WLFI-backed loan on Dolomite.",
       "type": "news",
@@ -114,22 +130,6 @@
       "published_at": "2026-12-02T07:05:40+00:00",
       "tags": [
         "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-8-36966a3f8a",
-      "title": "BOJ Explores Wiring Stablecoins Into Central Bank Money As Japan's Megabanks Ready Their Own Tokens",
-      "summary": "BOJ Explores Wiring Stablecoins Into Central Bank Money As Japan's Megabanks Ready Their Own Tokens \n\n                Authored by Jose Antonio Lanz via Decrypt   ,    The Bank of Japan is exploring how blockchain-based financial assets could be integrated into the existing banking system , with a senior official calling for stronger connections between privately issued digital currencies and central bank money.     Speaking at an International Monetary Fund seminar in Tokyo on Friday, BOJ Executive Director Kazushige Kamiyama  argued  that  stablecoins would require appropriate regulation of their reserves alongside \"well-designed links to central bank money\" to preserve financial stability .  Kamiyama's argument is the idea that money denominated in the same currency should be interchangeable at face value. A digital token representing 1,000 yen should be worth as much as 1,000 yen sitting in a bank account, regardless of who issues it or which network processes the transaction.  Toke",
-      "type": "macro",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://www.zerohedge.com/crypto/boj-explores-wiring-stablecoins-central-bank-money-japans-megabanks-ready-their-own-tokens",
-      "source_name": "ZeroHedge",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "tags": [
-        "macro",
         "markets"
       ]
     }
