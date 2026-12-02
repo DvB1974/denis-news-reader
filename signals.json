@@ -1,10 +1,26 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-02T14:31:50.438776+00:00",
+  "generated_at": "2026-12-02T16:00:17.470024+00:00",
   "signals": [
     {
-      "id": "news-1-803a1d3c40",
+      "id": "news-1-504bfe0d1e",
+      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "summary": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "opportunity",
+      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+      "source_name": "CoinDesk",
+      "published_at": "2026-12-02T15:52:58+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-2-803a1d3c40",
       "title": "​The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
       "summary": "​The European Banking Authority (EBA) today published a Report on stablecoin market developments in the European Union, highlighting the rapid growth in stablecoin market capitalisation, the high concentration of market activity in US dollar-denominated electronic money tokens (EMTs), and the increasing links between stablecoin markets and traditional finance. The Report calls for enhanced monitoring and supervisory attention in several areas, notably the availability and comparability of market data, reserve asset arrangements, dependencies on key market infrastructures, and the potential cross-border transmission of liquidity risks, particularly in multi-issuance arrangements.",
       "type": "regulation",
@@ -21,7 +37,7 @@
       ]
     },
     {
-      "id": "news-2-3c1d1d9f86",
+      "id": "news-3-3c1d1d9f86",
       "title": "Europese Commissie wil MiCA uitbreiden voor tokenisering en niet-EU stablecoin-emittenten",
       "summary": "The European Commission is reportedly seeking comment from stakeholders on expanding MiCA rules until Sept. 30.",
       "type": "news",
@@ -37,7 +53,7 @@
       ]
     },
     {
-      "id": "news-3-320e6c3419",
+      "id": "news-4-320e6c3419",
       "title": "Volgende ECB-president prefereert gettokeniseerde bankstortingen boven stablecoins",
       "summary": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
       "type": "news",
@@ -53,7 +69,24 @@
       ]
     },
     {
-      "id": "news-4-16c03ea154",
+      "id": "news-5-3d0dce0aae",
+      "title": "​Latest EBA MREL dashboard shows stable requirements and continued preference for bail-in as resolution strategy",
+      "summary": "​The European Banking Authority (EBA) today published its latest semi-annual dashboard on the minimum requirement for own funds and eligible liabilities (MREL), providing an update on resolution planning and on the resources banks use to meet their requirements. As of June 2026, MREL requirements remained broadly stable across bank categories, while bail-in continued to be the preferred resolution strategy in terms of risk-weighted assets (RWAs).",
+      "type": "regulation",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "risk",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/latest-eba-mrel-dashboard-shows-stable-requirements-and-continued-preference-bail-resolution",
+      "source_name": "EBA",
+      "published_at": "2026-12-02T09:20:28+00:00",
+      "tags": [
+        "regulation",
+        "EU",
+        "private-banking"
+      ]
+    },
+    {
+      "id": "news-6-16c03ea154",
       "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
       "summary": "Aron previously criticized Robinhood for listing a tokenized version of AMC's shares and demanded that trading stop.",
       "type": "news",
@@ -69,7 +102,7 @@
       ]
     },
     {
-      "id": "news-5-eb6b4e9ad5",
+      "id": "news-7-eb6b4e9ad5",
       "title": "Opvolgers Lagarde: standpunten kandidaten over bitcoin, stablecoins en CBDCs",
       "summary": "Changing of Lagarde: How the candidates to be next ECB president view bitcoin, stablecoins and CBDCs",
       "type": "news",
@@ -85,7 +118,7 @@
       ]
     },
     {
-      "id": "news-6-d89343b8cf",
+      "id": "news-8-d89343b8cf",
       "title": "ECB en EU centrale banken willen MiCA-depositorequirements voor stablecoins aanpassen",
       "summary": "The ECB and EU central banks want to replace MiCA’s stablecoin bank-deposit requirements with liquidity thresholds, warning that sudden withdrawals could strain lenders.",
       "type": "news",
@@ -98,40 +131,6 @@
       "tags": [
         "crypto",
         "markets"
-      ]
-    },
-    {
-      "id": "news-7-23fee21bfb",
-      "title": "EBA publiceert ontwerpmethodologie voor boeterollen onder MiCA",
-      "summary": "​The European Banking Authority (EBA) published today a Consultation Paper with a draft methodology for setting fines in its role as supervisor under MiCA. The objective is to ensure that fines imposed on issuers of significant crypto-assets are consistent, proportionate and transparent, and effectively support compliance with the regulatory framework.",
-      "type": "regulation",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "neutral",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/european-banking-authority-consults-draft-methodology-setting-fines-under-markets-crypto-assets",
-      "source_name": "EBA",
-      "published_at": "2026-06-26T13:27:24+00:00",
-      "tags": [
-        "regulation",
-        "EU",
-        "private-banking"
-      ]
-    },
-    {
-      "id": "news-8-c4b83845f5",
-      "title": "ECB publishes new digital euro progress report",
-      "summary": "ECB publishes new digital euro progress report",
-      "type": "regulation",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "neutral",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "source_name": "ECB Press Releases",
-      "published_at": "2026-12-02T09:00:00+00:00",
-      "tags": [
-        "macro",
-        "regulation",
-        "ECB"
       ]
     }
   ]
