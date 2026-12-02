@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-02T09:00:21.882062+00:00",
+  "generated_at": "2026-12-02T10:00:22.376512+00:00",
   "signals": [
     {
       "id": "news-1-803a1d3c40",
@@ -118,19 +118,20 @@
       ]
     },
     {
-      "id": "news-8-0e18c90fe9",
-      "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
-      "summary": "USD1's depegging coincided with a sharp decline in WLFI token following concerns surrounding a large WLFI-backed loan on Dolomite.",
-      "type": "news",
+      "id": "news-8-c4b83845f5",
+      "title": "ECB publishes new digital euro progress report",
+      "summary": "ECB publishes new digital euro progress report",
+      "type": "regulation",
       "impact": "high",
       "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
-      "source_name": "The Block",
-      "published_at": "2026-12-02T07:05:40+00:00",
+      "tone": "neutral",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "source_name": "ECB Press Releases",
+      "published_at": "2026-12-02T09:00:00+00:00",
       "tags": [
-        "crypto",
-        "markets"
+        "macro",
+        "regulation",
+        "ECB"
       ]
     }
   ]
