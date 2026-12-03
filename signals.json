@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-03T14:00:22.496008+00:00",
+  "generated_at": "2026-12-03T15:00:20.744600+00:00",
   "signals": [
     {
       "id": "news-1-504bfe0d1e",
@@ -36,7 +36,23 @@
       ]
     },
     {
-      "id": "news-3-803a1d3c40",
+      "id": "news-3-320e6c3419",
+      "title": "Volgende ECB-president prefereert gettokeniseerde bankstortingen boven stablecoins",
+      "summary": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "opportunity",
+      "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
+      "source_name": "CoinDesk",
+      "published_at": "2026-11-27T11:22:42+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-4-803a1d3c40",
       "title": "​The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
       "summary": "​The European Banking Authority (EBA) today published a Report on stablecoin market developments in the European Union, highlighting the rapid growth in stablecoin market capitalisation, the high concentration of market activity in US dollar-denominated electronic money tokens (EMTs), and the increasing links between stablecoin markets and traditional finance. The Report calls for enhanced monitoring and supervisory attention in several areas, notably the availability and comparability of market data, reserve asset arrangements, dependencies on key market infrastructures, and the potential cross-border transmission of liquidity risks, particularly in multi-issuance arrangements.",
       "type": "regulation",
@@ -50,22 +66,6 @@
         "regulation",
         "EU",
         "private-banking"
-      ]
-    },
-    {
-      "id": "news-4-320e6c3419",
-      "title": "Volgende ECB-president prefereert gettokeniseerde bankstortingen boven stablecoins",
-      "summary": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-      "source_name": "CoinDesk",
-      "published_at": "2026-11-27T11:22:42+00:00",
-      "tags": [
-        "crypto",
-        "markets"
       ]
     },
     {
