@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-03T09:00:15.750863+00:00",
+  "generated_at": "2026-12-03T10:00:15.341915+00:00",
   "signals": [
     {
       "id": "news-1-504bfe0d1e",
@@ -118,16 +118,16 @@
       ]
     },
     {
-      "id": "news-8-3d0dce0aae",
-      "title": "​Latest EBA MREL dashboard shows stable requirements and continued preference for bail-in as resolution strategy",
-      "summary": "​The European Banking Authority (EBA) today published its latest semi-annual dashboard on the minimum requirement for own funds and eligible liabilities (MREL), providing an update on resolution planning and on the resources banks use to meet their requirements. As of June 2026, MREL requirements remained broadly stable across bank categories, while bail-in continued to be the preferred resolution strategy in terms of risk-weighted assets (RWAs).",
+      "id": "news-8-ad7d37dc39",
+      "title": "​Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsheet shows",
+      "summary": "​The European Banking Authority (EBA) today published its Innovation Trends Factsheet 2026, providing an overview of the main technological developments and emerging innovations shaping the EU/EEA banking and payments sector. It finds that artificial intelligence (AI) is now standard across EU/EEA banking: 99% of banks use it, up 26 percentage points since 2023. The factsheet also points to new risks stemming from dependence on a few technology providers.",
       "type": "regulation",
       "impact": "high",
       "confidence": 95,
       "tone": "risk",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/latest-eba-mrel-dashboard-shows-stable-requirements-and-continued-preference-bail-resolution",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
       "source_name": "EBA",
-      "published_at": "2026-12-02T09:20:28+00:00",
+      "published_at": "2026-12-03T09:44:01+00:00",
       "tags": [
         "regulation",
         "EU",
