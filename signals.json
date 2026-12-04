@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-04T14:00:15.939745+00:00",
+  "generated_at": "2026-12-04T15:00:37.566632+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -52,24 +52,7 @@
       ]
     },
     {
-      "id": "news-4-803a1d3c40",
-      "title": "​The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
-      "summary": "​The European Banking Authority (EBA) today published a Report on stablecoin market developments in the European Union, highlighting the rapid growth in stablecoin market capitalisation, the high concentration of market activity in US dollar-denominated electronic money tokens (EMTs), and the increasing links between stablecoin markets and traditional finance. The Report calls for enhanced monitoring and supervisory attention in several areas, notably the availability and comparability of market data, reserve asset arrangements, dependencies on key market infrastructures, and the potential cross-border transmission of liquidity risks, particularly in multi-issuance arrangements.",
-      "type": "regulation",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "risk",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
-      "source_name": "EBA",
-      "published_at": "2026-12-01T14:58:38+00:00",
-      "tags": [
-        "regulation",
-        "EU",
-        "private-banking"
-      ]
-    },
-    {
-      "id": "news-5-eb6b4e9ad5",
+      "id": "news-4-eb6b4e9ad5",
       "title": "Opvolgers Lagarde: standpunten kandidaten over bitcoin, stablecoins en CBDCs",
       "summary": "Changing of Lagarde: How the candidates to be next ECB president view bitcoin, stablecoins and CBDCs",
       "type": "news",
@@ -85,7 +68,7 @@
       ]
     },
     {
-      "id": "news-6-d89343b8cf",
+      "id": "news-5-d89343b8cf",
       "title": "ECB en EU centrale banken willen MiCA-depositorequirements voor stablecoins aanpassen",
       "summary": "The ECB and EU central banks want to replace MiCA’s stablecoin bank-deposit requirements with liquidity thresholds, warning that sudden withdrawals could strain lenders.",
       "type": "news",
@@ -101,7 +84,7 @@
       ]
     },
     {
-      "id": "news-7-23fee21bfb",
+      "id": "news-6-23fee21bfb",
       "title": "EBA publiceert ontwerpmethodologie voor boeterollen onder MiCA",
       "summary": "​The European Banking Authority (EBA) published today a Consultation Paper with a draft methodology for setting fines in its role as supervisor under MiCA. The objective is to ensure that fines imposed on issuers of significant crypto-assets are consistent, proportionate and transparent, and effectively support compliance with the regulatory framework.",
       "type": "regulation",
@@ -111,6 +94,23 @@
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/european-banking-authority-consults-draft-methodology-setting-fines-under-markets-crypto-assets",
       "source_name": "EBA",
       "published_at": "2026-06-26T13:27:24+00:00",
+      "tags": [
+        "regulation",
+        "EU",
+        "private-banking"
+      ]
+    },
+    {
+      "id": "news-7-803a1d3c40",
+      "title": "​The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
+      "summary": "​The European Banking Authority (EBA) today published a Report on stablecoin market developments in the European Union, highlighting the rapid growth in stablecoin market capitalisation, the high concentration of market activity in US dollar-denominated electronic money tokens (EMTs), and the increasing links between stablecoin markets and traditional finance. The Report calls for enhanced monitoring and supervisory attention in several areas, notably the availability and comparability of market data, reserve asset arrangements, dependencies on key market infrastructures, and the potential cross-border transmission of liquidity risks, particularly in multi-issuance arrangements.",
+      "type": "regulation",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "risk",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+      "source_name": "EBA",
+      "published_at": "2026-12-01T14:58:38+00:00",
       "tags": [
         "regulation",
         "EU",
