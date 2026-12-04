@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-04T08:00:16.954435+00:00",
+  "generated_at": "2026-12-04T09:00:20.405159+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -118,19 +118,20 @@
       ]
     },
     {
-      "id": "news-8-add194d221",
-      "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
-      "summary": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
-      "type": "news",
+      "id": "news-8-056bd101c5",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "summary": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "type": "regulation",
       "impact": "high",
       "confidence": 95,
-      "tone": "risk",
-      "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
-      "source_name": "The Block",
-      "published_at": "2026-12-03T17:50:49+00:00",
+      "tone": "neutral",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "source_name": "ECB Press Releases",
+      "published_at": "2026-12-04T08:15:00+00:00",
       "tags": [
-        "crypto",
-        "markets"
+        "macro",
+        "regulation",
+        "ECB"
       ]
     }
   ]
