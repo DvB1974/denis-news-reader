@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-04T15:00:37.566632+00:00",
+  "generated_at": "2026-12-04T16:00:29.835335+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -20,23 +20,7 @@
       ]
     },
     {
-      "id": "news-2-504bfe0d1e",
-      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-      "summary": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-      "source_name": "CoinDesk",
-      "published_at": "2026-12-02T15:52:58+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-3-320e6c3419",
+      "id": "news-2-320e6c3419",
       "title": "Volgende ECB-president prefereert gettokeniseerde bankstortingen boven stablecoins",
       "summary": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
       "type": "news",
@@ -46,6 +30,22 @@
       "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
       "source_name": "CoinDesk",
       "published_at": "2026-11-27T11:22:42+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-3-504bfe0d1e",
+      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "summary": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "opportunity",
+      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+      "source_name": "CoinDesk",
+      "published_at": "2026-12-02T15:52:58+00:00",
       "tags": [
         "crypto",
         "markets"
@@ -118,20 +118,20 @@
       ]
     },
     {
-      "id": "news-8-056bd101c5",
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "summary": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "id": "news-8-496bd2ab23",
+      "title": "The EBA publishes its 2027 calendar for key EBA statistical products",
+      "summary": "The European Banking Authority (EBA) today published its 2027 Publication Calendar for key statistical products. The calendar supports the objectives of the EBA's Data Strategy 2026-2028, in particular Priority 3, \"Fast Track All Data Sharing - EBA as Leading Data Hub”, and provides stakeholders with greater visibility on upcoming data releases throughout the year.",
       "type": "regulation",
       "impact": "high",
       "confidence": 95,
       "tone": "neutral",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "source_name": "ECB Press Releases",
-      "published_at": "2026-12-04T08:15:00+00:00",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-2027-calendar-key-eba-statistical-products",
+      "source_name": "EBA",
+      "published_at": "2026-12-04T14:25:05+00:00",
       "tags": [
-        "macro",
         "regulation",
-        "ECB"
+        "EU",
+        "private-banking"
       ]
     }
   ]
