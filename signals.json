@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-07T09:00:18.877392+00:00",
+  "generated_at": "2026-12-07T10:00:18.865300+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -85,7 +85,24 @@
       ]
     },
     {
-      "id": "news-6-985734cbc1",
+      "id": "news-6-4074ec29c8",
+      "title": "The EBA consults on Guidelines on supervisory and resolution data requests",
+      "summary": "As part of its simplification and efficiency programme, the EBA today launched its consultation on draft Guidelines on making and designing data requests aimed at improving coordination and reducing duplication in data requests by supervisory and resolution authorities. The draft Guidelines set out a common framework for such authorities when designing and issuing data requests beyond existing EU reporting requirements. They are intended to make data collection practices more efficient, coordinated and proportionate across the Union. The consultation runs until 31 January 2027.",
+      "type": "regulation",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "neutral",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-guidelines-supervisory-and-resolution-data-requests",
+      "source_name": "EBA",
+      "published_at": "2026-12-07T08:57:08+00:00",
+      "tags": [
+        "regulation",
+        "EU",
+        "private-banking"
+      ]
+    },
+    {
+      "id": "news-7-985734cbc1",
       "title": "ECB lanceert Pontes voor afwikkeling van gettokeniseerde activa zonder stablecoins",
       "summary": "Pontes will expand its services and operating hours gradually, with full implementation expected by 2028 and more participants set to join.",
       "type": "news",
@@ -101,7 +118,7 @@
       ]
     },
     {
-      "id": "news-7-8d60b1c756",
+      "id": "news-8-8d60b1c756",
       "title": "VS en VK herbevestigen steun voor stablecoins en tokenisering in regelgeving",
       "summary": "In a July 8 meeting, US and UK regulators highlighted the implementation of the GENIUS Act, payment modernization and cross-border cooperation, reinforcing a shared framework for digital asset oversight.",
       "type": "news",
@@ -111,22 +128,6 @@
       "url": "https://cointelegraph.com/news/us-uk-deepen-crypto-regulatory-cooperation-genius-act-stablecoins",
       "source_name": "Cointelegraph",
       "published_at": "2026-08-04T19:58:48+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-8-504bfe0d1e",
-      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-      "summary": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-      "source_name": "CoinDesk",
-      "published_at": "2026-12-02T15:52:58+00:00",
       "tags": [
         "crypto",
         "markets"
