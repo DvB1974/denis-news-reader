@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-07T13:00:18.864958+00:00",
+  "generated_at": "2026-12-07T14:00:14.201124+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -85,7 +85,24 @@
       ]
     },
     {
-      "id": "news-6-4074ec29c8",
+      "id": "news-6-6c358ae8a7",
+      "title": "The EBA publishes roadmap for the delivery of its mandates under the revised Bank Recovery and Resolution Directive (BRRD3)",
+      "summary": "The European Banking Authority (EBA) today published its roadmap for delivering its mandates under the revised Bank Recovery and Resolution Directive (BRRD3), part of the Crisis Management and Deposit Insurance (CMDI) package. The roadmap sets out what the EBA will deliver and when, including its new role of coordinating EU-wide crisis simulation exercises. It will support the efficient implementation of the revised crisis management and resolution framework across the EU, which Member States must transpose by 11 May 2028.",
+      "type": "regulation",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "neutral",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-roadmap-delivery-its-mandates-under-revised-bank-recovery-and-resolution-directive",
+      "source_name": "EBA",
+      "published_at": "2026-12-07T13:00:00+00:00",
+      "tags": [
+        "regulation",
+        "EU",
+        "private-banking"
+      ]
+    },
+    {
+      "id": "news-7-4074ec29c8",
       "title": "The EBA consults on Guidelines on supervisory and resolution data requests",
       "summary": "As part of its simplification and efficiency programme, the EBA today launched its consultation on draft Guidelines on making and designing data requests aimed at improving coordination and reducing duplication in data requests by supervisory and resolution authorities. The draft Guidelines set out a common framework for such authorities when designing and issuing data requests beyond existing EU reporting requirements. They are intended to make data collection practices more efficient, coordinated and proportionate across the Union. The consultation runs until 31 January 2027.",
       "type": "regulation",
@@ -102,7 +119,7 @@
       ]
     },
     {
-      "id": "news-7-985734cbc1",
+      "id": "news-8-985734cbc1",
       "title": "ECB lanceert Pontes voor afwikkeling van gettokeniseerde activa zonder stablecoins",
       "summary": "Pontes will expand its services and operating hours gradually, with full implementation expected by 2028 and more participants set to join.",
       "type": "news",
@@ -112,22 +129,6 @@
       "url": "https://cointelegraph.com/news/eurosystem-central-bank-money-tokenized-finance",
       "source_name": "Cointelegraph",
       "published_at": "2026-09-21T11:27:00+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-8-8d60b1c756",
-      "title": "VS en VK herbevestigen steun voor stablecoins en tokenisering in regelgeving",
-      "summary": "In a July 8 meeting, US and UK regulators highlighted the implementation of the GENIUS Act, payment modernization and cross-border cooperation, reinforcing a shared framework for digital asset oversight.",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://cointelegraph.com/news/us-uk-deepen-crypto-regulatory-cooperation-genius-act-stablecoins",
-      "source_name": "Cointelegraph",
-      "published_at": "2026-08-04T19:58:48+00:00",
       "tags": [
         "crypto",
         "markets"
