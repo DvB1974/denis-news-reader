@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-08T15:00:22.037277+00:00",
+  "generated_at": "2026-12-08T16:00:15.208323+00:00",
   "signals": [
     {
       "id": "news-1-5f0906a3f4",
@@ -68,7 +68,23 @@
       ]
     },
     {
-      "id": "news-5-eb6b4e9ad5",
+      "id": "news-5-28d56da4bb",
+      "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+      "summary": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "risk",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "source_name": "CoinDesk",
+      "published_at": "2026-12-08T15:52:56+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-6-eb6b4e9ad5",
       "title": "Opvolgers Lagarde: standpunten kandidaten over bitcoin, stablecoins en CBDCs",
       "summary": "Changing of Lagarde: How the candidates to be next ECB president view bitcoin, stablecoins and CBDCs",
       "type": "news",
@@ -84,7 +100,7 @@
       ]
     },
     {
-      "id": "news-6-d89343b8cf",
+      "id": "news-7-d89343b8cf",
       "title": "ECB en EU centrale banken willen MiCA-depositorequirements voor stablecoins aanpassen",
       "summary": "The ECB and EU central banks want to replace MiCA’s stablecoin bank-deposit requirements with liquidity thresholds, warning that sudden withdrawals could strain lenders.",
       "type": "news",
@@ -100,7 +116,7 @@
       ]
     },
     {
-      "id": "news-7-23fee21bfb",
+      "id": "news-8-23fee21bfb",
       "title": "EBA publiceert ontwerpmethodologie voor boeterollen onder MiCA",
       "summary": "​The European Banking Authority (EBA) published today a Consultation Paper with a draft methodology for setting fines in its role as supervisor under MiCA. The objective is to ensure that fines imposed on issuers of significant crypto-assets are consistent, proportionate and transparent, and effectively support compliance with the regulatory framework.",
       "type": "regulation",
@@ -110,23 +126,6 @@
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/european-banking-authority-consults-draft-methodology-setting-fines-under-markets-crypto-assets",
       "source_name": "EBA",
       "published_at": "2026-06-26T13:27:24+00:00",
-      "tags": [
-        "regulation",
-        "EU",
-        "private-banking"
-      ]
-    },
-    {
-      "id": "news-8-0675031a07",
-      "title": "The EBA updates consumer factsheet on key tips for consumers when choosing online banking services",
-      "summary": "The European Banking Authority (EBA) today published an updated factsheet to help consumers make safer and more informed choices when choosing online banking services. As more financial products and services are offered online, consumers are increasingly exposed to digital marketing, fraud attempts and complex online offers. The updated factsheet provides practical tips to help consumers navigate these risks and understand their rights and obligations before signing up for a product.",
-      "type": "regulation",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "risk",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-updates-consumer-factsheet-key-tips-consumers-when-choosing-online-banking-services",
-      "source_name": "EBA",
-      "published_at": "2026-12-08T14:00:00+00:00",
       "tags": [
         "regulation",
         "EU",
