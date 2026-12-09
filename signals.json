@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-09T06:02:48.669203+00:00",
+  "generated_at": "2026-12-09T08:00:19.633005+00:00",
   "signals": [
     {
       "id": "news-1-5f0906a3f4",
@@ -117,18 +117,18 @@
       ]
     },
     {
-      "id": "news-8-28d56da4bb",
-      "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
-      "summary": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
-      "type": "news",
+      "id": "news-8-9dabf716f5",
+      "title": "High energy costs weigh on British cement and chemicals manufacturers",
+      "summary": "Output declined by 21% in the five years to September 2026 due to plant closures and cuts in production",
+      "type": "macro",
       "impact": "high",
       "confidence": 95,
-      "tone": "risk",
-      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
-      "source_name": "CoinDesk",
-      "published_at": "2026-12-08T15:52:56+00:00",
+      "tone": "neutral",
+      "url": "https://www.ft.com/content/3d9bfb16-fab1-465a-b06f-94378317f2c9?syn-25a6b1a6=1",
+      "source_name": "FT – Markets",
+      "published_at": "2026-12-09T05:00:05+00:00",
       "tags": [
-        "crypto",
+        "macro",
         "markets"
       ]
     }
