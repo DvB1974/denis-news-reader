@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-08T21:00:16.542103+00:00",
+  "generated_at": "2026-12-09T06:02:48.669203+00:00",
   "signals": [
     {
       "id": "news-1-5f0906a3f4",
@@ -36,23 +36,7 @@
       ]
     },
     {
-      "id": "news-3-41f9ea2d63",
-      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
-      "source_name": "Cointelegraph",
-      "published_at": "2026-12-08T12:33:11+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-4-320e6c3419",
+      "id": "news-3-320e6c3419",
       "title": "Volgende ECB-president prefereert gettokeniseerde bankstortingen boven stablecoins",
       "summary": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
       "type": "news",
@@ -68,23 +52,23 @@
       ]
     },
     {
-      "id": "news-5-28d56da4bb",
-      "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
-      "summary": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+      "id": "news-4-41f9ea2d63",
+      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
       "type": "news",
       "impact": "high",
       "confidence": 95,
-      "tone": "risk",
-      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
-      "source_name": "CoinDesk",
-      "published_at": "2026-12-08T15:52:56+00:00",
+      "tone": "opportunity",
+      "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
+      "source_name": "Cointelegraph",
+      "published_at": "2026-12-08T12:33:11+00:00",
       "tags": [
         "crypto",
         "markets"
       ]
     },
     {
-      "id": "news-6-eb6b4e9ad5",
+      "id": "news-5-eb6b4e9ad5",
       "title": "Opvolgers Lagarde: standpunten kandidaten over bitcoin, stablecoins en CBDCs",
       "summary": "Changing of Lagarde: How the candidates to be next ECB president view bitcoin, stablecoins and CBDCs",
       "type": "news",
@@ -100,7 +84,7 @@
       ]
     },
     {
-      "id": "news-7-d89343b8cf",
+      "id": "news-6-d89343b8cf",
       "title": "ECB en EU centrale banken willen MiCA-depositorequirements voor stablecoins aanpassen",
       "summary": "The ECB and EU central banks want to replace MiCA’s stablecoin bank-deposit requirements with liquidity thresholds, warning that sudden withdrawals could strain lenders.",
       "type": "news",
@@ -116,7 +100,7 @@
       ]
     },
     {
-      "id": "news-8-23fee21bfb",
+      "id": "news-7-23fee21bfb",
       "title": "EBA publiceert ontwerpmethodologie voor boeterollen onder MiCA",
       "summary": "​The European Banking Authority (EBA) published today a Consultation Paper with a draft methodology for setting fines in its role as supervisor under MiCA. The objective is to ensure that fines imposed on issuers of significant crypto-assets are consistent, proportionate and transparent, and effectively support compliance with the regulatory framework.",
       "type": "regulation",
@@ -130,6 +114,22 @@
         "regulation",
         "EU",
         "private-banking"
+      ]
+    },
+    {
+      "id": "news-8-28d56da4bb",
+      "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+      "summary": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "risk",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "source_name": "CoinDesk",
+      "published_at": "2026-12-08T15:52:56+00:00",
+      "tags": [
+        "crypto",
+        "markets"
       ]
     }
   ]
