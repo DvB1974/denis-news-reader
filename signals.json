@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-09T17:04:56.321819+00:00",
+  "generated_at": "2026-12-09T18:04:47.587933+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -21,7 +21,7 @@
     },
     {
       "id": "news-2-5f0906a3f4",
-      "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+      "title": "Tether investeert in Ethena voor stablecoins en getokeniseerd goud in DeFi",
       "summary": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
       "type": "news",
       "impact": "high",
@@ -53,7 +53,7 @@
     },
     {
       "id": "news-4-41f9ea2d63",
-      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+      "title": "Qivalis start europeese stablecoin EURqi op Ethereum met selecte partners",
       "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
       "type": "news",
       "impact": "high",
@@ -117,18 +117,18 @@
       ]
     },
     {
-      "id": "news-8-20a3edc5d3",
-      "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
-      "summary": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
-      "type": "macro",
+      "id": "news-8-94955f8fda",
+      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
+      "summary": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
+      "type": "news",
       "impact": "high",
       "confidence": 95,
       "tone": "opportunity",
-      "url": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
-      "source_name": "FT – Markets",
-      "published_at": "2026-12-09T10:53:45+00:00",
+      "url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
+      "source_name": "CoinDesk",
+      "published_at": "2026-12-09T17:14:15+00:00",
       "tags": [
-        "macro",
+        "crypto",
         "markets"
       ]
     }
