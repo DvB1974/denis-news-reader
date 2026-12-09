@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-09T09:00:28.826742+00:00",
+  "generated_at": "2026-12-09T10:00:18.553242+00:00",
   "signals": [
     {
       "id": "news-1-5f0906a3f4",
@@ -117,19 +117,20 @@
       ]
     },
     {
-      "id": "news-8-9dabf716f5",
-      "title": "High energy costs weigh on British cement and chemicals manufacturers",
-      "summary": "Output declined by 21% in the five years to September 2026 due to plant closures and cuts in production",
-      "type": "macro",
+      "id": "news-8-050bd2a94b",
+      "title": "The EBA finds current regulatory framework effective in managing residual credit losses",
+      "summary": "The European Banking Authority (EBA) today published its report on residual credit losses in Central Securities Depositories (CSDs), concluding that the current regulatory framework is effective in managing residual credit exposures arising from securities settlement activities.",
+      "type": "regulation",
       "impact": "high",
       "confidence": 95,
-      "tone": "neutral",
-      "url": "https://www.ft.com/content/3d9bfb16-fab1-465a-b06f-94378317f2c9?syn-25a6b1a6=1",
-      "source_name": "FT – Markets",
-      "published_at": "2026-12-09T05:00:05+00:00",
+      "tone": "risk",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-current-regulatory-framework-effective-managing-residual-credit-losses",
+      "source_name": "EBA",
+      "published_at": "2026-12-09T09:20:21+00:00",
       "tags": [
-        "macro",
-        "markets"
+        "regulation",
+        "EU",
+        "private-banking"
       ]
     }
   ]
