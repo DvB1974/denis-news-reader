@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-09T11:00:17.475716+00:00",
+  "generated_at": "2026-12-09T12:00:18.148460+00:00",
   "signals": [
     {
       "id": "news-1-5f0906a3f4",
@@ -117,20 +117,19 @@
       ]
     },
     {
-      "id": "news-8-050bd2a94b",
-      "title": "The EBA finds current regulatory framework effective in managing residual credit losses",
-      "summary": "The European Banking Authority (EBA) today published its report on residual credit losses in Central Securities Depositories (CSDs), concluding that the current regulatory framework is effective in managing residual credit exposures arising from securities settlement activities.",
-      "type": "regulation",
+      "id": "news-8-20a3edc5d3",
+      "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
+      "summary": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
+      "type": "macro",
       "impact": "high",
       "confidence": 95,
-      "tone": "risk",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-current-regulatory-framework-effective-managing-residual-credit-losses",
-      "source_name": "EBA",
-      "published_at": "2026-12-09T09:20:21+00:00",
+      "tone": "opportunity",
+      "url": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
+      "source_name": "FT – Markets",
+      "published_at": "2026-12-09T10:53:45+00:00",
       "tags": [
-        "regulation",
-        "EU",
-        "private-banking"
+        "macro",
+        "markets"
       ]
     }
   ]
