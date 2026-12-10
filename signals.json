@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-10T16:00:17.295239+00:00",
+  "generated_at": "2026-12-10T17:00:26.423849+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -101,18 +101,18 @@
       ]
     },
     {
-      "id": "news-7-896de094f2",
-      "title": "Kritieke chemicaliën vormen toenemend risico voor industriële bedrijfsvoering",
-      "summary": "There needs to be more visibility on industry data to identify risks and build resilience",
-      "type": "macro",
+      "id": "news-7-dacc48d0a0",
+      "title": "FDIC keurt GENIUS Act-regel goed; toezichthouders klaar voor stablecoins",
+      "summary": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
+      "type": "news",
       "impact": "high",
       "confidence": 95,
-      "tone": "risk",
-      "url": "https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0",
-      "source_name": "FT – Markets",
-      "published_at": "2026-12-10T05:00:12+00:00",
+      "tone": "opportunity",
+      "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+      "source_name": "CoinDesk",
+      "published_at": "2026-12-10T16:25:10+00:00",
       "tags": [
-        "macro",
+        "crypto",
         "markets"
       ]
     },
