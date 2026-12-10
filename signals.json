@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-09T21:00:22.099018+00:00",
+  "generated_at": "2026-12-10T06:01:45.498141+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -20,23 +20,7 @@
       ]
     },
     {
-      "id": "news-2-5f0906a3f4",
-      "title": "Tether investeert in Ethena voor stablecoins en getokeniseerd goud in DeFi",
-      "summary": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
-      "source_name": "CoinDesk",
-      "published_at": "2026-12-08T13:56:53+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-3-320e6c3419",
+      "id": "news-2-320e6c3419",
       "title": "Volgende ECB-president prefereert gettokeniseerde bankstortingen boven stablecoins",
       "summary": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
       "type": "news",
@@ -52,23 +36,23 @@
       ]
     },
     {
-      "id": "news-4-41f9ea2d63",
-      "title": "Qivalis start europeese stablecoin EURqi op Ethereum met selecte partners",
-      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
+      "id": "news-3-5f0906a3f4",
+      "title": "Tether investeert in Ethena voor stablecoins en getokeniseerd goud in DeFi",
+      "summary": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
       "type": "news",
       "impact": "high",
       "confidence": 95,
       "tone": "opportunity",
-      "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
-      "source_name": "Cointelegraph",
-      "published_at": "2026-12-08T12:33:11+00:00",
+      "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+      "source_name": "CoinDesk",
+      "published_at": "2026-12-08T13:56:53+00:00",
       "tags": [
         "crypto",
         "markets"
       ]
     },
     {
-      "id": "news-5-eb6b4e9ad5",
+      "id": "news-4-eb6b4e9ad5",
       "title": "Opvolgers Lagarde: standpunten kandidaten over bitcoin, stablecoins en CBDCs",
       "summary": "Changing of Lagarde: How the candidates to be next ECB president view bitcoin, stablecoins and CBDCs",
       "type": "news",
@@ -84,7 +68,7 @@
       ]
     },
     {
-      "id": "news-6-d89343b8cf",
+      "id": "news-5-d89343b8cf",
       "title": "ECB en EU centrale banken willen MiCA-depositorequirements voor stablecoins aanpassen",
       "summary": "The ECB and EU central banks want to replace MiCA’s stablecoin bank-deposit requirements with liquidity thresholds, warning that sudden withdrawals could strain lenders.",
       "type": "news",
@@ -100,7 +84,7 @@
       ]
     },
     {
-      "id": "news-7-23fee21bfb",
+      "id": "news-6-23fee21bfb",
       "title": "EBA publiceert ontwerpmethodologie voor boeterollen onder MiCA",
       "summary": "​The European Banking Authority (EBA) published today a Consultation Paper with a draft methodology for setting fines in its role as supervisor under MiCA. The objective is to ensure that fines imposed on issuers of significant crypto-assets are consistent, proportionate and transparent, and effectively support compliance with the regulatory framework.",
       "type": "regulation",
@@ -117,16 +101,32 @@
       ]
     },
     {
-      "id": "news-8-cd19f5bbe3",
-      "title": "ECB-president: digitale euro sterker dan stablecoins voor financiële onafhankelijkheid",
-      "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
+      "id": "news-7-896de094f2",
+      "title": "Kritieke chemicaliën vormen toenemend risico voor industriële bedrijfsvoering",
+      "summary": "There needs to be more visibility on industry data to identify risks and build resilience",
+      "type": "macro",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "risk",
+      "url": "https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0",
+      "source_name": "FT – Markets",
+      "published_at": "2026-12-10T05:00:12+00:00",
+      "tags": [
+        "macro",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-8-41f9ea2d63",
+      "title": "Qivalis start europeese stablecoin EURqi op Ethereum met selecte partners",
+      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
       "type": "news",
       "impact": "high",
       "confidence": 95,
       "tone": "opportunity",
-      "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
+      "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
       "source_name": "Cointelegraph",
-      "published_at": "2026-12-09T18:50:41+00:00",
+      "published_at": "2026-12-08T12:33:11+00:00",
       "tags": [
         "crypto",
         "markets"
