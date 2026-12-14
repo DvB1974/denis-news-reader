@@ -1,10 +1,27 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-14T17:00:20.593665+00:00",
+  "generated_at": "2026-12-14T19:00:19.724309+00:00",
   "signals": [
     {
-      "id": "news-1-03eb03fc35",
+      "id": "news-1-594c14ed8b",
+      "title": "VS opent aanvraagperiode voor stablecoin-uitgeverijen, OCC dringt aan op spoed",
+      "summary": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "type": "regulation",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "opportunity",
+      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "source_name": "CoinDesk – Policy",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "tags": [
+        "regulation",
+        "MiCA",
+        "crypto"
+      ]
+    },
+    {
+      "id": "news-2-03eb03fc35",
       "title": "VK onderzoekt stablecoins, digitale pond en tokenisering",
       "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
       "type": "news",
@@ -20,7 +37,7 @@
       ]
     },
     {
-      "id": "news-2-3c1d1d9f86",
+      "id": "news-3-3c1d1d9f86",
       "title": "Europese Commissie wil MiCA uitbreiden voor tokenisering en niet-EU stablecoin-emittenten",
       "summary": "The European Commission is reportedly seeking comment from stakeholders on expanding MiCA rules until Sept. 30.",
       "type": "news",
@@ -36,7 +53,7 @@
       ]
     },
     {
-      "id": "news-3-320e6c3419",
+      "id": "news-4-320e6c3419",
       "title": "Volgende ECB-president prefereert gettokeniseerde bankstortingen boven stablecoins",
       "summary": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
       "type": "news",
@@ -46,22 +63,6 @@
       "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
       "source_name": "CoinDesk",
       "published_at": "2026-11-27T11:22:42+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-4-be94d9b84a",
-      "title": "Bitcoinveiligheidskwestie roept vragen op over getokeniseerde aandelen",
-      "summary": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "neutral",
-      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "source_name": "CoinDesk",
-      "published_at": "2026-12-13T17:32:11+00:00",
       "tags": [
         "crypto",
         "markets"
@@ -117,20 +118,19 @@
       ]
     },
     {
-      "id": "news-8-21526084bf",
-      "title": "ECB kiest ontwerp voor nieuwe eurobiljetten",
-      "summary": "ECB selects design for new euro banknotes",
-      "type": "regulation",
+      "id": "news-8-be94d9b84a",
+      "title": "Bitcoinveiligheidskwestie roept vragen op over getokeniseerde aandelen",
+      "summary": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+      "type": "news",
       "impact": "high",
       "confidence": 95,
       "tone": "neutral",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-      "source_name": "ECB Press Releases",
-      "published_at": "2026-12-14T16:40:00+00:00",
+      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "source_name": "CoinDesk",
+      "published_at": "2026-12-13T17:32:11+00:00",
       "tags": [
-        "macro",
-        "regulation",
-        "ECB"
+        "crypto",
+        "markets"
       ]
     }
   ]
