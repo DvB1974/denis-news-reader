@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-14T10:00:19.283892+00:00",
+  "generated_at": "2026-12-14T11:00:20.585815+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -101,7 +101,23 @@
       ]
     },
     {
-      "id": "news-7-6ead15d0b7",
+      "id": "news-7-5c5b2ddd24",
+      "title": "SBI en Kbank onderzoeken stablecoins voor grensoverschrijdende betalingen",
+      "summary": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "opportunity",
+      "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
+      "source_name": "Cointelegraph",
+      "published_at": "2026-12-14T10:25:49+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-8-6ead15d0b7",
       "title": "Kbank en SBI Holdings werken samen aan stablecoin-remittancesysteem",
       "summary": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.",
       "type": "news",
@@ -111,22 +127,6 @@
       "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
       "source_name": "The Block",
       "published_at": "2026-12-14T07:26:27+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-8-985734cbc1",
-      "title": "ECB lanceert Pontes voor afwikkeling van gettokeniseerde activa zonder stablecoins",
-      "summary": "Pontes will expand its services and operating hours gradually, with full implementation expected by 2028 and more participants set to join.",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://cointelegraph.com/news/eurosystem-central-bank-money-tokenized-finance",
-      "source_name": "Cointelegraph",
-      "published_at": "2026-09-21T11:27:00+00:00",
       "tags": [
         "crypto",
         "markets"
