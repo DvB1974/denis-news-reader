@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-14T15:00:21.824905+00:00",
+  "generated_at": "2026-12-14T16:00:19.912977+00:00",
   "signals": [
     {
       "id": "news-1-03eb03fc35",
@@ -117,19 +117,20 @@
       ]
     },
     {
-      "id": "news-8-5c5b2ddd24",
-      "title": "SBI en Kbank onderzoeken stablecoins voor grensoverschrijdende betalingen",
-      "summary": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.",
-      "type": "news",
+      "id": "news-8-670f12dcc9",
+      "title": "ECB neemt standpunt in over benoeming toekomstige president en twee directieleden",
+      "summary": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "type": "regulation",
       "impact": "high",
       "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
-      "source_name": "Cointelegraph",
-      "published_at": "2026-12-14T10:25:49+00:00",
+      "tone": "neutral",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "source_name": "ECB Press Releases",
+      "published_at": "2026-12-14T15:00:00+00:00",
       "tags": [
-        "crypto",
-        "markets"
+        "macro",
+        "regulation",
+        "ECB"
       ]
     }
   ]
