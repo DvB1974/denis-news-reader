@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-14T20:00:17.920488+00:00",
+  "generated_at": "2026-12-14T21:00:26.330106+00:00",
   "signals": [
     {
       "id": "news-1-594c14ed8b",
@@ -118,16 +118,16 @@
       ]
     },
     {
-      "id": "news-8-be94d9b84a",
-      "title": "Bitcoinveiligheidskwestie roept vragen op over getokeniseerde aandelen",
-      "summary": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+      "id": "news-8-9cc551377b",
+      "title": "OCC opent aanvraagperiode voor stablecoin-licenties voor GENIUS Act",
+      "summary": "The Office of the Comptroller of the Currency is urging stablecoin issuers to submit applications for federal licensing in the coming weeks.",
       "type": "news",
       "impact": "high",
       "confidence": 95,
-      "tone": "neutral",
-      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "source_name": "CoinDesk",
-      "published_at": "2026-12-13T17:32:11+00:00",
+      "tone": "opportunity",
+      "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+      "source_name": "The Block",
+      "published_at": "2026-12-14T20:32:08+00:00",
       "tags": [
         "crypto",
         "markets"
