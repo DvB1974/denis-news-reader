@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-15T12:00:22.406608+00:00",
+  "generated_at": "2026-12-15T13:00:26.586303+00:00",
   "signals": [
     {
       "id": "news-1-594c14ed8b",
@@ -21,23 +21,7 @@
       ]
     },
     {
-      "id": "news-2-03eb03fc35",
-      "title": "VK onderzoekt stablecoins, digitale pond en tokenisering",
-      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "risk",
-      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
-      "source_name": "Cointelegraph",
-      "published_at": "2026-12-14T13:00:03+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-3-3c1d1d9f86",
+      "id": "news-2-3c1d1d9f86",
       "title": "Europese Commissie wil MiCA uitbreiden voor tokenisering en niet-EU stablecoin-emittenten",
       "summary": "The European Commission is reportedly seeking comment from stakeholders on expanding MiCA rules until Sept. 30.",
       "type": "news",
@@ -47,6 +31,22 @@
       "url": "https://www.theblock.co/post/407613/european-commission-expand-mica-tokenization-non-eu-stablecoin-report",
       "source_name": "The Block",
       "published_at": "2026-07-08T15:32:22+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-3-03eb03fc35",
+      "title": "VK onderzoekt stablecoins, digitale pond en tokenisering",
+      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "risk",
+      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
+      "source_name": "Cointelegraph",
+      "published_at": "2026-12-14T13:00:03+00:00",
       "tags": [
         "crypto",
         "markets"
