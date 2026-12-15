@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-14T21:00:26.330106+00:00",
+  "generated_at": "2026-12-15T06:00:39.989889+00:00",
   "signals": [
     {
       "id": "news-1-594c14ed8b",
@@ -118,16 +118,16 @@
       ]
     },
     {
-      "id": "news-8-9cc551377b",
-      "title": "OCC opent aanvraagperiode voor stablecoin-licenties voor GENIUS Act",
-      "summary": "The Office of the Comptroller of the Currency is urging stablecoin issuers to submit applications for federal licensing in the coming weeks.",
+      "id": "news-8-3ef840b790",
+      "title": "OCC biedt stablecoin-emittenten tijdelijke vrijstellingen onder nieuwe regelgeving",
+      "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
       "type": "news",
       "impact": "high",
       "confidence": 95,
       "tone": "opportunity",
-      "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
-      "source_name": "The Block",
-      "published_at": "2026-12-14T20:32:08+00:00",
+      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules",
+      "source_name": "Cointelegraph",
+      "published_at": "2026-12-14T21:51:41+00:00",
       "tags": [
         "crypto",
         "markets"
