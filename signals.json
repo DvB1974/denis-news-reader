@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-15T10:00:19.000874+00:00",
+  "generated_at": "2026-12-15T11:00:20.254041+00:00",
   "signals": [
     {
       "id": "news-1-594c14ed8b",
@@ -118,19 +118,20 @@
       ]
     },
     {
-      "id": "news-8-985734cbc1",
-      "title": "ECB lanceert Pontes voor afwikkeling van gettokeniseerde activa zonder stablecoins",
-      "summary": "Pontes will expand its services and operating hours gradually, with full implementation expected by 2028 and more participants set to join.",
-      "type": "news",
+      "id": "news-8-24d2b0c180",
+      "title": "EBA start raadpleging over wijzigingen MREL-berekeningsrichtlijnen",
+      "summary": "The European Banking Authority (EBA) today launched a public consultation on amendments to the draft Regulatory Technical Standards (RTS) on the methodology for estimating the Pillar 2 requirement (P2R) and the combined buffer requirement (CBR) for setting the minimum requirement for own funds and eligible liabilities (MREL). The consultation runs until 15 March 2027.",
+      "type": "regulation",
       "impact": "high",
       "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://cointelegraph.com/news/eurosystem-central-bank-money-tokenized-finance",
-      "source_name": "Cointelegraph",
-      "published_at": "2026-09-21T11:27:00+00:00",
+      "tone": "neutral",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-amendments-rts-expanding-scope-methodology-estimating-p2r-and-cbr-mrel-setting",
+      "source_name": "EBA",
+      "published_at": "2026-12-15T10:07:10+00:00",
       "tags": [
-        "crypto",
-        "markets"
+        "regulation",
+        "EU",
+        "private-banking"
       ]
     }
   ]
