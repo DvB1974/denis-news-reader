@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-16T13:00:31.648436+00:00",
+  "generated_at": "2026-12-16T14:00:32.150652+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -20,7 +20,24 @@
       ]
     },
     {
-      "id": "news-2-594c14ed8b",
+      "id": "news-2-0775b79b27",
+      "title": "Bitcoin-kritiek keert terug, waarschijnlijk gezond voor markt",
+      "summary": "Bitcoin's obituaries are back, and that's a good thing",
+      "type": "regulation",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "neutral",
+      "url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
+      "source_name": "CoinDesk – Policy",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "tags": [
+        "regulation",
+        "MiCA",
+        "crypto"
+      ]
+    },
+    {
+      "id": "news-3-594c14ed8b",
       "title": "VS opent aanvraagperiode voor stablecoin-uitgeverijen, OCC dringt aan op spoed",
       "summary": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
       "type": "regulation",
@@ -37,7 +54,7 @@
       ]
     },
     {
-      "id": "news-3-320e6c3419",
+      "id": "news-4-320e6c3419",
       "title": "Volgende ECB-president prefereert gettokeniseerde bankstortingen boven stablecoins",
       "summary": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
       "type": "news",
@@ -53,7 +70,7 @@
       ]
     },
     {
-      "id": "news-4-03eb03fc35",
+      "id": "news-5-03eb03fc35",
       "title": "VK onderzoekt stablecoins, digitale pond en tokenisering",
       "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
       "type": "news",
@@ -63,22 +80,6 @@
       "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
       "source_name": "Cointelegraph",
       "published_at": "2026-12-14T13:00:03+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-5-8e414cac2e",
-      "title": "RedStone en Securitize testen quantum-resistente handtekeningen voor tokenized funds op Ethereum",
-      "summary": "RedStone is testing post-quantum signatures for tokenized fund data on Ethereum, including BlackRock's BUIDL.",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "risk",
-      "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
-      "source_name": "The Block",
-      "published_at": "2026-12-15T13:35:02+00:00",
       "tags": [
         "crypto",
         "markets"
