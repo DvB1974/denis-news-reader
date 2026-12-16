@@ -1,10 +1,26 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-15T21:00:22.590054+00:00",
+  "generated_at": "2026-12-16T06:00:46.431938+00:00",
   "signals": [
     {
-      "id": "news-1-594c14ed8b",
+      "id": "news-1-3c1d1d9f86",
+      "title": "Europese Commissie wil MiCA uitbreiden voor tokenisering en niet-EU stablecoin-emittenten",
+      "summary": "The European Commission is reportedly seeking comment from stakeholders on expanding MiCA rules until Sept. 30.",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "opportunity",
+      "url": "https://www.theblock.co/post/407613/european-commission-expand-mica-tokenization-non-eu-stablecoin-report",
+      "source_name": "The Block",
+      "published_at": "2026-07-08T15:32:22+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-2-594c14ed8b",
       "title": "VS opent aanvraagperiode voor stablecoin-uitgeverijen, OCC dringt aan op spoed",
       "summary": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
       "type": "regulation",
@@ -21,39 +37,7 @@
       ]
     },
     {
-      "id": "news-2-3c1d1d9f86",
-      "title": "Europese Commissie wil MiCA uitbreiden voor tokenisering en niet-EU stablecoin-emittenten",
-      "summary": "The European Commission is reportedly seeking comment from stakeholders on expanding MiCA rules until Sept. 30.",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://www.theblock.co/post/407613/european-commission-expand-mica-tokenization-non-eu-stablecoin-report",
-      "source_name": "The Block",
-      "published_at": "2026-07-08T15:32:22+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-3-03eb03fc35",
-      "title": "VK onderzoekt stablecoins, digitale pond en tokenisering",
-      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "risk",
-      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
-      "source_name": "Cointelegraph",
-      "published_at": "2026-12-14T13:00:03+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-4-320e6c3419",
+      "id": "news-3-320e6c3419",
       "title": "Volgende ECB-president prefereert gettokeniseerde bankstortingen boven stablecoins",
       "summary": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
       "type": "news",
@@ -63,6 +47,22 @@
       "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
       "source_name": "CoinDesk",
       "published_at": "2026-11-27T11:22:42+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-4-03eb03fc35",
+      "title": "VK onderzoekt stablecoins, digitale pond en tokenisering",
+      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "risk",
+      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
+      "source_name": "Cointelegraph",
+      "published_at": "2026-12-14T13:00:03+00:00",
       "tags": [
         "crypto",
         "markets"
@@ -85,39 +85,23 @@
       ]
     },
     {
-      "id": "news-6-2b5eb968fc",
-      "title": "WisdomTree ontvangt SEC-toestemming voor tokenisering van ETF's",
-      "summary": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "id": "news-6-3262c5e239",
+      "title": "WisdomTree ontvangt SEC-toestemming voor tokenisering van ETF-aandelen",
+      "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
       "type": "news",
       "impact": "high",
       "confidence": 95,
       "tone": "risk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "source_name": "CoinDesk",
-      "published_at": "2026-12-15T17:43:48+00:00",
+      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
+      "source_name": "Cointelegraph",
+      "published_at": "2026-12-15T21:47:40+00:00",
       "tags": [
         "crypto",
         "markets"
       ]
     },
     {
-      "id": "news-7-4c570655c8",
-      "title": "SEC verleent geen-bezwaar-brief voor WisdomTree's getokeniseerde ETF",
-      "summary": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "risk",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-      "source_name": "The Block",
-      "published_at": "2026-12-15T17:37:29+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-8-eb6b4e9ad5",
+      "id": "news-7-eb6b4e9ad5",
       "title": "Opvolgers Lagarde: standpunten kandidaten over bitcoin, stablecoins en CBDCs",
       "summary": "Changing of Lagarde: How the candidates to be next ECB president view bitcoin, stablecoins and CBDCs",
       "type": "news",
@@ -127,6 +111,22 @@
       "url": "https://www.coindesk.com/policy/2026/11/14/changing-of-lagarde-how-the-candidates-to-be-next-ecb-president-view-bitcoin-stablecoins-and-cbdcs",
       "source_name": "CoinDesk",
       "published_at": "2026-11-15T07:00:00+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-8-d89343b8cf",
+      "title": "ECB en EU centrale banken willen MiCA-depositorequirements voor stablecoins aanpassen",
+      "summary": "The ECB and EU central banks want to replace MiCA’s stablecoin bank-deposit requirements with liquidity thresholds, warning that sudden withdrawals could strain lenders.",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "risk",
+      "url": "https://cointelegraph.com/news/escb-new-stablecoin-liquidity-rules-bank-risks",
+      "source_name": "Cointelegraph",
+      "published_at": "2026-09-22T11:22:00+00:00",
       "tags": [
         "crypto",
         "markets"
