@@ -1,7 +1,7 @@
 {
   "schema": "denis-capital.signals.v1",
   "source": "Denis Capital News",
-  "generated_at": "2026-12-16T16:00:21.886772+00:00",
+  "generated_at": "2026-12-19T09:26:01.677100+00:00",
   "signals": [
     {
       "id": "news-1-3c1d1d9f86",
@@ -20,41 +20,7 @@
       ]
     },
     {
-      "id": "news-2-0775b79b27",
-      "title": "Bitcoin-kritiek keert terug, waarschijnlijk gezond voor markt",
-      "summary": "Bitcoin's obituaries are back, and that's a good thing",
-      "type": "regulation",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "neutral",
-      "url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-      "source_name": "CoinDesk – Policy",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "tags": [
-        "regulation",
-        "MiCA",
-        "crypto"
-      ]
-    },
-    {
-      "id": "news-3-594c14ed8b",
-      "title": "VS opent aanvraagperiode voor stablecoin-uitgeverijen, OCC dringt aan op spoed",
-      "summary": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
-      "type": "regulation",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "opportunity",
-      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
-      "source_name": "CoinDesk – Policy",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "tags": [
-        "regulation",
-        "MiCA",
-        "crypto"
-      ]
-    },
-    {
-      "id": "news-4-320e6c3419",
+      "id": "news-2-320e6c3419",
       "title": "Volgende ECB-president prefereert gettokeniseerde bankstortingen boven stablecoins",
       "summary": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
       "type": "news",
@@ -70,23 +36,7 @@
       ]
     },
     {
-      "id": "news-5-03eb03fc35",
-      "title": "VK onderzoekt stablecoins, digitale pond en tokenisering",
-      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
-      "type": "news",
-      "impact": "high",
-      "confidence": 95,
-      "tone": "risk",
-      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
-      "source_name": "Cointelegraph",
-      "published_at": "2026-12-14T13:00:03+00:00",
-      "tags": [
-        "crypto",
-        "markets"
-      ]
-    },
-    {
-      "id": "news-6-eb6b4e9ad5",
+      "id": "news-3-eb6b4e9ad5",
       "title": "Opvolgers Lagarde: standpunten kandidaten over bitcoin, stablecoins en CBDCs",
       "summary": "Changing of Lagarde: How the candidates to be next ECB president view bitcoin, stablecoins and CBDCs",
       "type": "news",
@@ -102,7 +52,7 @@
       ]
     },
     {
-      "id": "news-7-d89343b8cf",
+      "id": "news-4-d89343b8cf",
       "title": "ECB en EU centrale banken willen MiCA-depositorequirements voor stablecoins aanpassen",
       "summary": "The ECB and EU central banks want to replace MiCA’s stablecoin bank-deposit requirements with liquidity thresholds, warning that sudden withdrawals could strain lenders.",
       "type": "news",
@@ -118,7 +68,7 @@
       ]
     },
     {
-      "id": "news-8-23fee21bfb",
+      "id": "news-5-23fee21bfb",
       "title": "EBA publiceert ontwerpmethodologie voor boeterollen onder MiCA",
       "summary": "​The European Banking Authority (EBA) published today a Consultation Paper with a draft methodology for setting fines in its role as supervisor under MiCA. The objective is to ensure that fines imposed on issuers of significant crypto-assets are consistent, proportionate and transparent, and effectively support compliance with the regulatory framework.",
       "type": "regulation",
@@ -132,6 +82,55 @@
         "regulation",
         "EU",
         "private-banking"
+      ]
+    },
+    {
+      "id": "news-6-985734cbc1",
+      "title": "ECB lanceert Pontes voor afwikkeling van gettokeniseerde activa zonder stablecoins",
+      "summary": "Pontes will expand its services and operating hours gradually, with full implementation expected by 2028 and more participants set to join.",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "opportunity",
+      "url": "https://cointelegraph.com/news/eurosystem-central-bank-money-tokenized-finance",
+      "source_name": "Cointelegraph",
+      "published_at": "2026-09-21T11:27:00+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-7-8d60b1c756",
+      "title": "VS en VK herbevestigen steun voor stablecoins en tokenisering in regelgeving",
+      "summary": "In a July 8 meeting, US and UK regulators highlighted the implementation of the GENIUS Act, payment modernization and cross-border cooperation, reinforcing a shared framework for digital asset oversight.",
+      "type": "news",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "opportunity",
+      "url": "https://cointelegraph.com/news/us-uk-deepen-crypto-regulatory-cooperation-genius-act-stablecoins",
+      "source_name": "Cointelegraph",
+      "published_at": "2026-08-04T19:58:48+00:00",
+      "tags": [
+        "crypto",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-8-594c14ed8b",
+      "title": "VS opent aanvraagperiode voor stablecoin-uitgeverijen, OCC dringt aan op spoed",
+      "summary": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "type": "regulation",
+      "impact": "high",
+      "confidence": 95,
+      "tone": "opportunity",
+      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "source_name": "CoinDesk – Policy",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "tags": [
+        "regulation",
+        "MiCA",
+        "crypto"
       ]
     }
   ]
